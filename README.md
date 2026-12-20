@@ -14,6 +14,7 @@ SanpOS is an operating system based on [AROS](https://aros.org) (x86_64, ABIv11)
 | [`apps/SanpOS-Settings`](apps/SanpOS-Settings) | Settings |
 | [`apps/SanpOS-Weather`](apps/SanpOS-Weather) | Weather |
 | [`apps/SanpOS-Calendar`](apps/SanpOS-Calendar) | Calendar |
+| [`apps/SanpOS-Calculator`](apps/SanpOS-Calculator) | Calculator |
 | [`apps/SanpOS-MediaPlayer`](apps/SanpOS-MediaPlayer) | Media player |
 | [`apps/SanpCleaner`](apps/SanpCleaner) | Cleanup tool |
 | [`apps/SanpOS-Workspace`](apps/SanpOS-Workspace) | My Workspace and the Save As window |
