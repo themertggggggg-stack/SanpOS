@@ -55,10 +55,15 @@ code of the covered files available under the same licence. The author
 gives no warranty (see 3.4).
 
 Apps in this group (see Part 2 for the list): SanpOS Setup, Meridien Web
-Browser, Quillwork, SeaIDE, SanpCleaner, SanpSave, SanpPad, SanpOS
-Settings, the power dialog, SanpOS_Calculator, SanpOS_Calendar,
-SanpOS_Weather, SanpOSMediaPlayer, Directory Surfer, and Guru Meditation /
-GuruHook (the crash dialog and its hook).
+Browser, Quillwork, SanpCleaner, SanpSave, SanpOS Settings,
+SanpOS_Calendar, SanpOS_Weather, SanpOSMediaPlayer, Directory Surfer, and
+Guru Meditation / GuruHook (the crash dialog and its hook).
+
+Not published: SeaIDE, SanpPad, SanpOS_Calculator and the power dialog.
+Their source code is not released. They are included in the SanpOS disc
+as ready-to-run programs only. Copyright (c) 2026 Nazmi Mert Ertas (Matt
+Ertas), all rights reserved: you may run them as part of SanpOS, but you
+may not copy them out, modify them or redistribute them on their own.
 
 The notice inside an app's own drawer or About window always wins.
 
@@ -118,13 +123,13 @@ Licence for all in this list: AROS Public License 1.1 (APL)
     SanpOS Setup (Tools/SanpOSSetup)
     Meridien Web Browser (Utilities/Meridien)
     Quillwork text editor (Tools/Quillwork)
-    SeaIDE
-    SanpCleaner, SanpSave, SanpPad
-    SanpOS Settings, power dialog, SanpOS_Calculator, SanpOS_Calendar,
-    SanpOS_Weather, SanpOSMediaPlayer
+    SanpCleaner, SanpSave
+    SanpOS Settings, SanpOS_Calendar, SanpOS_Weather, SanpOSMediaPlayer
     Guru Meditation, GuruHook (System/Guru, System/GuruHook)
     Directory Surfer (Tools/DirectorySurfer, Utilities/DirectorySurfer)
   Copyright (c) Nazmi Mert Ertas (Matt Ertas).
+  Not published (all rights reserved, binary only on the disc): SeaIDE,
+  SanpPad, SanpOS_Calculator, the power dialog.
   Meridien links these third-party libraries (each under its own licence,
   listed in 2.3): QuickJS, mbedTLS, stb_truetype, nanosvg, libwebp, brotli.
   Meridien's layout and loading behaviour follows approaches from Mozilla
