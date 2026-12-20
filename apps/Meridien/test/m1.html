@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Modern</title><style>
+:root{--bg:#0b1020;--acc:#4f8cff;--r:16px}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:#e8ecf8}
+.hero{padding:60px 24px;text-align:center;background:linear-gradient(135deg,#1a2a6c,#b21f1f 55%,#fdbb2d)}
+.hero h1{font-size:44px;margin:0 0 10px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.pill{display:inline-block;padding:10px 22px;border-radius:999px;background:var(--acc);color:#fff;box-shadow:0 6px 20px rgba(79,140,255,.5)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;padding:24px}
+.card{background:linear-gradient(180deg,#1b2440,#121a30);border:1px solid #2a3558;border-radius:var(--r);padding:18px}
+.card .dot{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#9cc0ff,#2f6fe0)}
+.row{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:0 24px}
+.badge{transform:rotate(-6deg);background:#ffd24a;color:#222;padding:4px 10px;border-radius:6px}
+.fade{opacity:.6;filter:blur(1px)}
+@media (max-width:600px){.hero h1{font-size:28px}}
+a{color:#8cc4ff;text-decoration:none}
+.tag::before{content:"#";color:#7a8bb8}
+</style></head><body>
+<div class="hero"><h1>Meridien Test</h1><p>Gradients, shadows, grid, flex</p><span class="pill">Get started</span></div>
+<div class="grid"><div class="card"><div class="dot"></div><h3>One</h3><p>Alpha card with a <a href="#">link</a>.</p></div><div class="card"><div class="dot"></div><h3>Two</h3><p class="tag">tagged</p></div><div class="card"><div class="dot"></div><h3>Three</h3><p>Third card text here.</p></div></div>
+<div class="row"><span class="badge">NEW</span><span class="fade">faded</span><button>OK</button></div>
+</body></html>

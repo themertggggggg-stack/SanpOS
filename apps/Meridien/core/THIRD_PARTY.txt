@@ -1,0 +1,9 @@
+Meridien third-party components (all permit commercial redistribution):
+ - QuickJS-ng (third_party/quickjs)   MIT        - JavaScript engine
+ - stb_image / stb_truetype           Public domain / MIT
+ - Liberation Sans (fonts/)           SIL OFL 1.1 (fonts/LICENSE-Liberation.txt)
+ - Open Sans (core/uifonts_data.h)      SIL OFL 1.1 (fonts/LICENSE-OpenSans.txt)
+ - DejaVu Sans (fonts/)               Bitstream Vera / DejaVu free licence (fallback glyphs)
+ - Brotli decoder (third_party/brotli)  MIT licence, Google
+ - mbedTLS (HTTPS, from the SanpOS TLS port)  Apache-2.0
+The HTML/CSS parser, layout engine, painter, DOM bridge and networking glue are original code.

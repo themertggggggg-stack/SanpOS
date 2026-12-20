@@ -6,12 +6,21 @@ SanpOS is an operating system based on [AROS](https://aros.org) (x86_64, ABIv11)
 
 ## Where the code is
 
-| Repository | What it is |
+| Where | What it is |
 |---|---|
+| [`apps/SanpOS-Setup`](apps/SanpOS-Setup) | The SanpOS installer, with a disk manager |
+| [`apps/Meridien`](apps/Meridien) | Meridien Web Browser |
+| [`apps/Quillwork`](apps/Quillwork) | Rich text editor |
+| [`apps/SanpOS-Settings`](apps/SanpOS-Settings) | Settings |
+| [`apps/SanpOS-Weather`](apps/SanpOS-Weather) | Weather |
+| [`apps/SanpOS-Calendar`](apps/SanpOS-Calendar) | Calendar |
+| [`apps/SanpOS-MediaPlayer`](apps/SanpOS-MediaPlayer) | Media player |
+| [`apps/SanpCleaner`](apps/SanpCleaner) | Cleanup tool |
+| [`apps/SanpOS-Workspace`](apps/SanpOS-Workspace) | My Workspace and the Save As window |
 | [SanpOS-Modifications-on-AROS](https://github.com/themertggggggg-stack/SanpOS-Modifications-on-AROS) | Changes to AROS itself, the Workbench add-ons and Guru Meditation |
 | [Directory-Surfer](https://github.com/themertggggggg-stack/Directory-Surfer) | File manager |
 
-More app repositories (installer, browser, editor, settings, weather, calendar, media player) are published under this account as they are added.
+Each app folder has its own `README.md` and `LICENSE`.
 
 ## Licence
 

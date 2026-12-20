@@ -1,0 +1,105 @@
+.KEY dummy
+; Installs / updates Quillwork.  Run it from the drawer it came in:   Execute InstallQuillwork
+; 1. Every copy of Quillwork found in the usual places is replaced by this new one. 2. If none is found, it is installed to SYS:Tools.
+; 3. A Workbench shortcut is added.
+IF NOT EXISTS Quillwork
+  Echo "Quillwork not found next to InstallQuillwork."
+  Quit 10
+ENDIF
+Set quill_done 0
+
+IF EXISTS SYS:Tools/Quillwork
+  Copy Quillwork SYS:Tools/Quillwork
+  Protect SYS:Tools/Quillwork +e
+  Set quill_done 1
+  Echo "Updated SYS:Tools/Quillwork"
+ENDIF
+IF EXISTS SYS:Utilities/Quillwork
+  Copy Quillwork SYS:Utilities/Quillwork
+  Protect SYS:Utilities/Quillwork +e
+  Set quill_done 1
+  Echo "Updated SYS:Utilities/Quillwork"
+ENDIF
+IF EXISTS SYS:Programs/Quillwork
+  Copy Quillwork SYS:Programs/Quillwork
+  Protect SYS:Programs/Quillwork +e
+  Set quill_done 1
+  Echo "Updated SYS:Programs/Quillwork"
+ENDIF
+IF EXISTS SanpOS:Programs/Quillwork
+  Copy Quillwork SanpOS:Programs/Quillwork
+  Protect SanpOS:Programs/Quillwork +e
+  Set quill_done 1
+  Echo "Updated SanpOS:Programs/Quillwork"
+ENDIF
+IF EXISTS SYS:Extras/Utilities/Quillwork
+  Copy Quillwork SYS:Extras/Utilities/Quillwork
+  Protect SYS:Extras/Utilities/Quillwork +e
+  Set quill_done 1
+  Echo "Updated SYS:Extras/Utilities/Quillwork"
+ENDIF
+IF EXISTS SYS:C/Quillwork
+  Copy Quillwork SYS:C/Quillwork
+  Protect SYS:C/Quillwork +e
+  Set quill_done 1
+  Echo "Updated SYS:C/Quillwork"
+ENDIF
+IF EXISTS SYS:Quillwork
+  Copy Quillwork SYS:Quillwork
+  Protect SYS:Quillwork +e
+  Set quill_done 1
+  Echo "Updated SYS:Quillwork"
+ENDIF
+IF EXISTS RAM:Quillwork
+  Copy Quillwork RAM:Quillwork
+  Protect RAM:Quillwork +e
+  Set quill_done 1
+  Echo "Updated RAM:Quillwork"
+ENDIF
+IF EXISTS C:Quillwork
+  Copy Quillwork C:Quillwork
+  Protect C:Quillwork +e
+  Set quill_done 1
+  Echo "Updated C:Quillwork"
+ENDIF
+
+IF NOT EXISTS SYS:Tools/Quillwork
+  IF "$quill_done" EQ "0"
+    Copy Quillwork SYS:Tools/Quillwork
+    Protect SYS:Tools/Quillwork +e
+    Echo "Installed SYS:Tools/Quillwork"
+  ENDIF
+ENDIF
+
+IF EXISTS Quillwork.info
+  IF EXISTS SYS:Tools/Quillwork
+    Copy Quillwork.info SYS:Tools/Quillwork.info
+  ENDIF
+  IF EXISTS SYS:Utilities/Quillwork
+    Copy Quillwork.info SYS:Utilities/Quillwork.info
+  ENDIF
+  IF EXISTS SYS:Programs/Quillwork
+    Copy Quillwork.info SYS:Programs/Quillwork.info
+  ENDIF
+  IF EXISTS SanpOS:Programs/Quillwork
+    Copy Quillwork.info SanpOS:Programs/Quillwork.info
+  ENDIF
+  IF EXISTS SYS:Extras/Utilities/Quillwork
+    Copy Quillwork.info SYS:Extras/Utilities/Quillwork.info
+  ENDIF
+ENDIF
+
+IF EXISTS SYS:Tools/Quillwork
+  IF NOT EXISTS SYS:.backdrop
+    Echo ":Tools/Quillwork" >SYS:.backdrop
+  ELSE
+    Search >NIL: SYS:.backdrop "Tools/Quillwork" QUIET
+    IF WARN
+      Echo ":Tools/Quillwork" >>SYS:.backdrop
+    ENDIF
+  ENDIF
+ENDIF
+
+Echo ""
+Echo "Quillwork is installed. In Wanderer choose Update all (or restart Wanderer) so the Workbench icon refreshes."
+Unset quill_done

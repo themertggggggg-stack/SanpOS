@@ -1,0 +1,21 @@
+<!doctype html><html><head><title>JS App</title><style>
+body{font-family:sans-serif;margin:0;background:#0f1115;color:#e8eaf0}
+#app{max-width:600px;margin:30px auto}
+.msg{padding:10px 14px;margin:8px 0;background:#1b1f27}
+.user{background:#10a37f;color:#fff}
+.hidden{display:none}
+</style></head><body><div id="app"><h2 id="t">loading...</h2></div>
+<script>
+const state = { items: [] };
+class Store { constructor(){ this.n = 0; } inc(){ return ++this.n; } }
+const s = new Store();
+function h(tag, props, ...kids){ const el = document.createElement(tag); for (const k in props||{}) { if (k === 'class') el.className = props[k]; else el.setAttribute(k, props[k]); } kids.flat().forEach(c => el.appendChild(typeof c === 'string' ? document.createTextNode(c) : c)); return el; }
+document.addEventListener('DOMContentLoaded', async () => {
+  document.getElementById('t').textContent = 'Hello from JavaScript ' + [1,2,3].map(x => x*2).join(',');
+  const app = document.getElementById('app');
+  const r = await fetch('/data.json'); const data = await r.json();
+  data.messages.forEach(m => app.appendChild(h('div', {class: 'msg ' + m.role}, m.role + ': ' + m.text)));
+  setTimeout(() => { app.appendChild(h('div', {class:'msg'}, 'timer fired, count=' + s.inc() + ' query=' + document.querySelectorAll('.msg').length)); }, 50);
+  app.insertAdjacentHTML('beforeend', '<p style="color:#8cc4ff">inserted via innerHTML, template: ' + `${1+1}` + '</p>');
+});
+</script></body></html>
