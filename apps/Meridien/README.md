@@ -1,4 +1,6 @@
-# Meridien
+# Meridien (Legacy Build)
+
+> **Legacy Build.** This is the old Meridien, with its own engine written in C. It is no longer developed. The current Meridien Web Browser uses WebKit and is released in its own repository: https://github.com/themertggggggg-stack/Meridien
 
 Meridien Web Browser: a web browser and engine for SanpOS (AROS), written in C.
 

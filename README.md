@@ -9,7 +9,7 @@ SanpOS is an operating system based on [AROS](https://aros.org) (x86_64, ABIv11)
 | Where | What it is |
 |---|---|
 | [`apps/SanpOS-Setup`](apps/SanpOS-Setup) | The SanpOS installer, with a disk manager |
-| [`apps/Meridien`](apps/Meridien) | Meridien Web Browser |
+| [`apps/Meridien`](apps/Meridien) | Meridien Web Browser (Legacy Build, replaced by a WebKit-based Meridien in its own repository) |
 | [`apps/Quillwork`](apps/Quillwork) | Rich text editor |
 | [`apps/SanpOS-Settings`](apps/SanpOS-Settings) | Settings |
 | [`apps/SanpOS-Weather`](apps/SanpOS-Weather) | Weather |
